@@ -82,7 +82,10 @@ const target = computed(() => {
   let path = window.location.pathname
   if (path.startsWith(base)) path = path.slice(base.length)
   else path = path.replace(/^\//, '')
-  return newUrl + path + window.location.search + window.location.hash
+  // ?da=robinweb: sul nuovo indirizzo compare il suggerimento di salvarlo nei preferiti.
+  const query = new URLSearchParams(window.location.search)
+  query.set('da', 'robinweb')
+  return `${newUrl}${path}?${query.toString()}${window.location.hash}`
 })
 
 let timer: ReturnType<typeof setInterval> | undefined
