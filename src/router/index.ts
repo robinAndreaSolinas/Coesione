@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import i18n from '@/i18n'
+import { withBase } from '@/api/client'
 
 const DASHBOARD_PAGES: Record<string, string> = {
   '/': 'Totale',
@@ -208,7 +209,7 @@ router.beforeEach(async (to, _from, next) => {
   const pageKey = DASHBOARD_PAGES[to.path]
   if (pageKey) {
     try {
-      const res = await fetch(`/api/v1/pages/visibility/${pageKey}`)
+      const res = await fetch(withBase(`/api/v1/pages/visibility/${pageKey}`))
       const vis = await res.json()
       if (vis.isPublic) {
         next()
