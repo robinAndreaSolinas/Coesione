@@ -20,7 +20,7 @@
         <p class="break-all rounded-lg border-2 border-brand-500 bg-brand-50 px-4 py-3 text-center text-lg font-semibold text-brand-700 dark:bg-gray-800 dark:text-brand-300">
           {{ newUrl }}
         </p>
-        <p><strong>Salvalo subito nei preferiti</strong> e usa solo quello d'ora in poi. Al primo accesso ti verrà chiesto di entrare di nuovo con le tue credenziali.</p>
+        <p><strong>Salvalo subito nei preferiti</strong> e usa solo quello d'ora in poi. Al primo accesso dal nuovo indirizzo ti verrà chiesto di entrare di nuovo: <strong>usa le stesse credenziali di sempre</strong> (stessa email e stessa password).</p>
       </div>
 
       <div class="mt-6 flex flex-col gap-3 sm:flex-row">
