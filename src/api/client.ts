@@ -1,4 +1,10 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api/v1'
+// Le URL che iniziano con / sono relative al prefisso di pubblicazione (VITE_BASE).
+export function withBase(path: string): string {
+  if (!path.startsWith('/') || path.startsWith('//')) return path
+  return import.meta.env.BASE_URL.replace(/\/$/, '') + path
+}
+
+const API_BASE = withBase(import.meta.env.VITE_API_URL || '/api/v1')
 
 export interface ApiUser {
   id: string

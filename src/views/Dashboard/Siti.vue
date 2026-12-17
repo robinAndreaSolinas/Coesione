@@ -78,6 +78,7 @@
 </template>
 
 <script setup lang="ts">
+import { withBase } from '@/api/client'
 import { computed, ref, onMounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useGoals } from '@/composables/useGoals'
@@ -107,7 +108,7 @@ onMounted(async () => {
     const headers: Record<string, string> = { 'Content-Type': 'application/json' }
     if (token) headers.Authorization = `Bearer ${token}`
 
-    const res = await fetch('/api/v1/site/unique-user', { headers })
+    const res = await fetch(withBase('/api/v1/site/unique-user'), { headers })
     if (!res.ok) {
       uniqueUsersMonthAvg.value = 0
       return

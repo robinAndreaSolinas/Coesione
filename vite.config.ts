@@ -7,6 +7,8 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Prefisso di pubblicazione (es. /coesione-349db862/ sotto dashboard.qntech.it). Default: radice.
+  base: process.env.VITE_BASE || '/',
   server: {
     proxy: {
       '/api': {
