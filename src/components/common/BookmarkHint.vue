@@ -8,7 +8,7 @@
         <path d="M20 76 V8" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
         <path d="M6 22 L20 6 L34 22" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
-      <span class="rounded-md bg-white px-3 py-1 text-sm font-semibold text-gray-900 shadow">Salva l'indirizzo che vedi qui in alto</span>
+      <span class="rounded-md bg-white px-3 py-1 text-sm font-semibold text-gray-900 shadow">Clicca la stella ☆ nella barra qui in alto</span>
     </div>
 
     <div class="relative flex min-h-full items-center justify-center p-4">
@@ -27,12 +27,11 @@
           <p class="font-semibold">Come fare:</p>
           <p v-if="mobile">Apri il menu del browser (⋮ oppure il tasto Condividi) e scegli «Aggiungi ai preferiti».</p>
           <template v-else>
-            <p>
-              Premi <kbd class="rounded border border-gray-300 bg-white px-2 py-0.5 font-mono text-sm dark:border-gray-600 dark:bg-gray-900">{{ shortcut }}</kbd>
-              e poi conferma con «Fine» o «Salva».
-            </p>
+            <p>Clicca la <strong>stella ☆</strong> nella barra degli indirizzi qui in alto, poi conferma con «Fine» o «Salva».</p>
             <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
-              In alternativa: menu del browser (⋮ o ☰) → «Preferiti» → «Aggiungi ai preferiti».
+              Non trovi la stella? Premi
+              <kbd class="rounded border border-gray-300 bg-white px-2 py-0.5 font-mono text-sm dark:border-gray-600 dark:bg-gray-900">{{ shortcut }}</kbd>:
+              fa la stessa cosa.
             </p>
           </template>
         </div>
